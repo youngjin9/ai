@@ -184,242 +184,242 @@
   "ranks": [
     {
       "순위": 1,
-      "팀명": "KIA",
-      "경기": 144,
-      "승": 87,
-      "무": 2,
-      "패": 55,
-      "승률": 0.613,
-      "게임차": "0.0",
-      "연속": "우승",
-      "최근10경기": "7승-3패-0무"
-    },
-    {
-      "순위": 2,
       "팀명": "삼성",
       "경기": 144,
-      "승": 78,
-      "무": 2,
-      "패": 64,
-      "승률": 0.549,
-      "게임차": "9.0",
-      "연속": "준우승",
-      "최근10경기": "5승-5패-0무"
-    },
-    {
-      "순위": 3,
-      "팀명": "LG",
-      "경기": 144,
-      "승": 76,
-      "무": 2,
-      "패": 66,
-      "승률": 0.535,
-      "게임차": "11.0",
-      "연속": "플레이오프",
-      "최근10경기": "6승-4패-0무"
-    },
-    {
-      "순위": 4,
-      "팀명": "두산",
-      "경기": 144,
-      "승": 74,
-      "무": 2,
-      "패": 68,
-      "승률": 0.521,
-      "게임차": "13.0",
-      "연속": "와일드카드",
+      "승": 83,
+      "무": 3,
+      "패": 58,
+      "승률": 0.589,
+      "게임차": "0.0",
+      "연속": "4패",
       "최근10경기": "4승-6패-0무"
     },
     {
-      "순위": 5,
+      "순위": 2,
       "팀명": "KT",
       "경기": 144,
-      "승": 72,
+      "승": 90,
+      "무": 5,
+      "패": 49,
+      "승률": 0.647,
+      "게임차": "-8.0",
+      "연속": "10승",
+      "최근10경기": "9승-0패-1무"
+    },
+    {
+      "순위": 3,
+      "팀명": "KIA",
+      "경기": 144,
+      "승": 79,
       "무": 2,
-      "패": 70,
-      "승률": 0.507,
-      "게임차": "15.0",
-      "연속": "와일드카드",
+      "패": 63,
+      "승률": 0.556,
+      "게임차": "4.5",
+      "연속": "1승",
+      "최근10경기": "7승-3패-0무"
+    },
+    {
+      "순위": 4,
+      "팀명": "LG",
+      "경기": 144,
+      "승": 78,
+      "무": 1,
+      "패": 65,
+      "승률": 0.545,
+      "게임차": "6.0",
+      "연속": "1패",
+      "최근10경기": "3승-7패-0무"
+    },
+    {
+      "순위": 5,
+      "팀명": "두산",
+      "경기": 144,
+      "승": 73,
+      "무": 5,
+      "패": 66,
+      "승률": 0.525,
+      "게임차": "9.0",
+      "연속": "2패",
       "최근10경기": "6승-4패-0무"
     },
     {
       "순위": 6,
       "팀명": "SSG",
       "경기": 144,
-      "승": 72,
-      "무": 2,
-      "패": 70,
-      "승률": 0.507,
-      "게임차": "15.0",
-      "연속": "5위결정전",
-      "최근10경기": "6승-4패-0무"
+      "승": 65,
+      "무": 5,
+      "패": 74,
+      "승률": 0.468,
+      "게임차": "17.0",
+      "연속": "1패",
+      "최근10경기": "7승-3패-0무"
     },
     {
       "순위": 7,
       "팀명": "롯데",
       "경기": 144,
-      "승": 66,
-      "무": 4,
-      "패": 74,
-      "승률": 0.471,
-      "게임차": "20.0",
-      "연속": "정규시즌",
-      "최근10경기": "5승-5패-0무"
+      "승": 64,
+      "무": 3,
+      "패": 77,
+      "승률": 0.454,
+      "게임차": "19.0",
+      "연속": "2승",
+      "최근10경기": "4승-5패-1무"
     },
     {
       "순위": 8,
-      "팀명": "한화",
+      "팀명": "NC",
       "경기": 144,
-      "승": 66,
+      "승": 64,
       "무": 2,
-      "패": 76,
-      "승률": 0.465,
-      "게임차": "21.0",
-      "연속": "정규시즌",
-      "최근10경기": "3승-7패-0무"
+      "패": 78,
+      "승률": 0.451,
+      "게임차": "19.5",
+      "연속": "1승",
+      "최근10경기": "2승-8패-0무"
     },
     {
       "순위": 9,
-      "팀명": "NC",
+      "팀명": "한화",
       "경기": 144,
-      "승": 61,
-      "무": 2,
-      "패": 81,
-      "승률": 0.43,
-      "게임차": "26.0",
-      "연속": "정규시즌",
-      "최근10경기": "4승-6패-0무"
+      "승": 57,
+      "무": 4,
+      "패": 83,
+      "승률": 0.407,
+      "게임차": "25.5",
+      "연속": "2패",
+      "최근10경기": "3승-7패-0무"
     },
     {
       "순위": 10,
       "팀명": "키움",
       "경기": 144,
-      "승": 58,
-      "무": 0,
-      "패": 86,
-      "승률": 0.403,
-      "게임차": "30.0",
-      "연속": "정규시즌",
-      "최근10경기": "3승-7패-0무"
+      "승": 50,
+      "무": 4,
+      "패": 90,
+      "승률": 0.357,
+      "게임차": "32.5",
+      "연속": "1승",
+      "최근10경기": "5승-5패-0무"
     }
   ],
   "sched": [
     {
-      "일시": "한국시리즈 1차전",
+      "일시": "11.03.(화)18:30",
       "원정팀": "삼성",
-      "원정점수": 1,
-      "원정투수/비고": "원태인",
-      "홈팀점수": 5,
-      "홈팀": "KIA",
-      "홈투수/비고": "정해영(승)",
-      "구장": "광주",
+      "원정점수": 7,
+      "원정투수/비고": "최원태패",
+      "홈팀점수": 8,
+      "홈팀": "KT",
+      "홈투수/비고": "승대니엘",
+      "구장": "수원",
+      "중계": "SBS"
+    },
+    {
+      "일시": "11.04.(수)18:30",
+      "원정팀": "삼성",
+      "원정점수": 3,
+      "원정투수/비고": "김태훈승",
+      "홈팀점수": 2,
+      "홈팀": "KT",
+      "홈투수/비고": "패오원석",
+      "구장": "수원",
       "중계": "MBC"
     },
     {
-      "일시": "한국시리즈 2차전",
-      "원정팀": "삼성",
-      "원정점수": 3,
-      "원정투수/비고": "황동재(패)",
-      "홈팀점수": 8,
-      "홈팀": "KIA",
-      "홈투수/비고": "양현종(승)",
-      "구장": "광주",
+      "일시": "11.06.(금)18:30",
+      "원정팀": "KT",
+      "원정점수": 1,
+      "원정투수/비고": "소형준패",
+      "홈팀점수": 5,
+      "홈팀": "삼성",
+      "홈투수/비고": "승후라도",
+      "구장": "대구",
       "중계": "KBS2"
     },
     {
-      "일시": "한국시리즈 3차전",
-      "원정팀": "KIA",
-      "원정점수": 2,
-      "원정투수/비고": "라우어(패)",
-      "홈팀점수": 4,
+      "일시": "11.07.(토)14:00",
+      "원정팀": "KT",
+      "원정점수": 5,
+      "원정투수/비고": "로건패",
+      "홈팀점수": 10,
       "홈팀": "삼성",
-      "홈투수/비고": "레예스(승)",
+      "홈투수/비고": "승이재희",
       "구장": "대구",
       "중계": "SBS"
     },
     {
-      "일시": "한국시리즈 4차전",
-      "원정팀": "KIA",
-      "원정점수": 9,
-      "원정투수/비고": "네일(승)",
-      "홈팀점수": 2,
+      "일시": "11.08.(일)14:00",
+      "원정팀": "KT",
+      "원정점수": 1,
+      "원정투수/비고": "대니엘패",
+      "홈팀점수": 12,
       "홈팀": "삼성",
-      "홈투수/비고": "원태인(패)",
+      "홈투수/비고": "승원태인",
       "구장": "대구",
       "중계": "MBC"
-    },
-    {
-      "일시": "한국시리즈 5차전",
-      "원정팀": "삼성",
-      "원정점수": 5,
-      "원정투수/비고": "이상민",
-      "홈팀점수": 7,
-      "홈팀": "KIA",
-      "홈투수/비고": "박찬호/정해영(승)",
-      "구장": "광주",
-      "중계": "KBS2"
     }
   ],
   "news": [
     {
-      "title": "[프로야구] KBO, 서울·수원·부산서 유소년 지도자 역량 강화 세미나 개최",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZZFpNYktaRkRNSjM5X0d5eFRpc0xOTzNncWpKRk5pMG9nMjc3em5qdEk0WFlNV0ZwYThaU0lVTDRzNXZSS2xmakp2Ny1XNHBydy1LQWxNSmswenR6?oc=5",
+      "title": "박해민 프로야구선수협회장 \"ABS 조정 의견 내년 초 KBO에 전달\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vQ21aVWlCREF6RWJrRkYyMmgybkN6d1U3QUdQSU9JdlVyeVpzbGtBdDlYZnFhUU1INDlTQnVXN0w3R2NoNGttN0p4S21FNjVTYmV4aWpneW5hYjjSAWBBVV95cUxPMnQ3WFdtYi10bUhKWWY0RjRNUVVQUUkwWEV4aGhVTUE3Zk0zelN6MkV5eE9uQkE4cm5ncmpVZ01vOFk1ZDhCMFdXc1pKMHYwakJqMU5WZTRFT3lNTGVCdTM?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Tue, 01 Dec 2026"
+    },
+    {
+      "title": "김도영, 프로야구 선수들이 뽑은 '올해의 선수상'...KBO MVP 이어 선수협회 최고 영예",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xV1k5OUlOaVBoOV9EcGQxVU9vMDgzbDRHRmFSZHJvd3NaYVhsU3pKSkMzUWRYM0o5bkRDVmVsVzZsQml1dElLczY3TTZzdlllNXZyYnJmNUFGZ0czN2VMaw?oc=5",
+      "source": "TSN KOREA",
+      "pubDate": "Tue, 01 Dec 2026"
+    },
+    {
+      "title": "[프로야구] KBO, 2027시즌 보류선수 568명 공시…두산 외인 3명 전원 제외",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WbGE4dDFKUWI4OHkxcXA3WlRvTENzazJjRWR4eGdia3U0X280VTNOT0ZpalZkX1VkY0NuUFgxaU5xM1M1dUV6eEdGQl9TZ1dNWURkQzZyYw?oc=5",
       "source": "뉴스핌",
-      "pubDate": "Fri, 27 Nov 2026"
+      "pubDate": "Mon, 30 Nov 2026"
     },
     {
-      "title": "구글의 첫 韓 스포츠 픽은 '프로야구'…내년 AI검색 등판",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSGNfUWk0bk1Mb3Jmck1fS2g1MVBaTEZGd3FoX2VwUjlnU1YtRlRRSEw1XzF6QzNTZ09haDZQcy1Wb1R4azJZdFNadC1lYS1rTURWd1hR?oc=5",
-      "source": "지디넷코리아",
-      "pubDate": "Wed, 25 Nov 2026"
+      "title": "받아도 받아도 끝이 없다, 상복 터진 김도영 [프로야구]",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41ZjZ2c1FLbGZ0SVZ6WHh6ODRZUTZLMXVLSVhRRVJZcHd1ZngzQ3IxaVR6Qm1pQnA0Q2pYN1JiMW45dGRlX2ZIOEhFM0RUSVZpOVVlT1FRSUZIZE1KcXJiaWNIT0dSQnl5ZWc?oc=5",
+      "source": "www.newsq.co.kr",
+      "pubDate": "Tue, 01 Dec 2026"
     },
     {
-      "title": "2026 KBO 프로야구 시상식 수상자들",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05YUNHS3VtT3NoUHJQSzNCYkhOT2tObERUOWpNU3MzWlRONXItcm5iLVBFTmdsYTNWNnBJbEEydU1mQVN0Q3ZfQ28wQQ?oc=5",
+      "title": "제43회 KBO 야구인 골프대회, KIA 이범호 감독 우승",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14Ymt5cUp2YmwteW5uYXhycXRpYU8yLUJJZHpVbkktRlFPZ1RUeG5HckNrYlctWVJwc005a25fNktqSnoxWlI1TnRhdENHQUE0ZGJBdDJoSnRtRjltb1Y4b2lvRGFyMDV3R1E?oc=5",
+      "source": "굿모닝투데이",
+      "pubDate": "Tue, 01 Dec 2026"
+    },
+    {
+      "title": "프로야구 LG, KBO리그 최초 해외 협업 상품 팝업 행사",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PRWVqaWVUaXh2dWR3VDF6QTZHbEgtOXN0Zk1NbElrWGZVTXlNLUhwOGRYeEJmTU9HMUtvR2JUYVJJd3pDV2lYS1gzLWZHZUNwdE80bHE2aw?oc=5",
       "source": "뉴스1",
-      "pubDate": "Thu, 26 Nov 2026"
+      "pubDate": "Mon, 30 Nov 2026"
     },
     {
-      "title": "구글에서 찾아보는 韓 프로야구⋯구글, KBO와 맞손",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53OTNzbTJzZkVESkdpdlJkSFZkU0FCUlcxTFlkblpkejJRWTBaM0hBUVh0RjF5bmNGMFlRSE9TWXdTTDFyTGZBMGZnQQ?oc=5",
-      "source": "아이뉴스24",
-      "pubDate": "Wed, 25 Nov 2026"
+      "title": "[IS 피플] 자이언츠 구단·KBO리그 새 역사 노리는 레이예스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1QW43TnlPZVF2ZnRmVVd1Yms3QlVFMl9zSDc4U01XTHlSSFhfZjI4RHNiZEFrcllVNW0yTVU2WFc1UlByVTFjY285XzhkWDktckYxeGh0a29NQlU?oc=5",
+      "source": "일간스포츠",
+      "pubDate": "Mon, 30 Nov 2026"
     },
     {
-      "title": "프로야구 생중계에 AI '제미나이' 뜬다…구글, KBO와 맞손",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtcjg3NExoYjNBa2ljWlpQdzU5QkI1WHdNX2lSblg4RjQ3QnRfekhENGIyMUVNOHh3ZEc2Z1JjcW9QSnhOUFdHYldsM3RNeVpoUVQwcVhkaTRCWUZYQURQY9IBeEFVX3lxTFBfU1hPNGtXMWV0ZDNaZ2I2RG94LVhETjg0TVBjZW1xSVU1enljemJ6WUVleHRUWk1IajNQQklJSnI1aUhqOVNLZnMzeXJsOS1nN1lQMXJfWWdtZFFBNFJCSXFvdzJRX1ZSTE1DRUI2V2dFOHhiNG5vWA?oc=5",
-      "source": "뉴시스",
-      "pubDate": "Wed, 25 Nov 2026"
+      "title": "‘좀비 담배 논란’ 야노 마사야 “KBO에서 영입 제안 받았다···날 가장 강하게 원하는 구단에 가고파”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXakVhSGRPMkFFWUs2VzkzWnZzUXg4ZjgyemFQUlhHYXg5cW1hbGFxeDVZb1NQYTJhLS1hRUxTd1hRUXJ4ZnpWN1dZVnVLZ0cyWEFNZE5XTVBucHpfS1HSAWNBVV95cUxNVURiVW1nbk9UMkdKVDZhclNaWWVIcWdSV2xkbVhjcnRQYUpaeFVBQ0F2b2xpa19xOFNrNzQ4MUU2dnljWGpZcWR2UjYtRXZpSERrZmE0OHE2aEJhRWJHWmJhYTA?oc=5",
+      "source": "스포츠경향",
+      "pubDate": "Tue, 01 Dec 2026"
     },
     {
-      "title": "김도영 4관왕ㆍ곽빈 3관왕⋯2026 프로야구 빛낸 별들(종합) [2026 KBO 시상식 ③]",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzSEFjb2NOQl9WeWFsaHlkbEFPN3NBR0Q3ZUg3X0VwU0dSd1Jqbi1qOEFmSHZPTVpxc01adDNEZkR2dDhkY1lXY3N0UWZSYi1TS0JNbQ?oc=5",
+      "title": "KIA 이범호 감독, KBO 야구인 골프대회 우승⋯버디 5개로 최다버디상도",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OUHd1TjhGb3BNN2MtSy1NYWhxSTdRTEc1bVAydjVQbTE1YjJEN1BPVFV5R1paWGxQemRBRUZwVFFocElmR0I2Q2NPT3dkSFYtVUE1aw?oc=5",
       "source": "이투데이",
-      "pubDate": "Thu, 26 Nov 2026"
+      "pubDate": "Mon, 30 Nov 2026"
     },
     {
-      "title": "구글, 프로야구 팬덤에 AI 검색 접목…KBO와 2027 시즌 공식 파트너십 체결",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EYkQ4SlRfOE9GRGNpcXRhZDlVcXltWFZFakdwVWJSUzAydzM3c2pNTnFyQW1FQW5tQ2hfZWRKNjNFLUVqMlFVaWtrbTdDaFU?oc=5",
-      "source": "벤처스퀘어",
-      "pubDate": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "프로야구에 제미나이 더한다…구글, KBO와 검색 파트너십 협약",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tRFdJR1ZSV2U0N2JPX0xqa3UyTnROSV9tRFV2bHJMXzVsMFBhUWp4UHFPT1ZjMjBVWG1kTzNYaDVBeml5OFZQTHY4UHQ5ZElGVGEtMzNJY0hoakZtQ1UtRw?oc=5",
-      "source": "아시아경제",
-      "pubDate": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "구글-KBO 손맞잡고 프로야구 팬 경험 더 다채롭게…",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GN0NGbHVlMTkyeDhxMmlOb0xIMldYNC1vS0tOTjQ1bGZvNlA4YmVJVFpmaXZGLXhnc0hhTW13ZnhwYzJsUDNtLWdXd3VkdTM3REhNVG5yZHZtSkZhLW1wX3pkQXRoaExBZnJoQTBqbm5rbUVhQUc0NQ?oc=5",
-      "source": "서울신문",
-      "pubDate": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "구글 '제미나이', 성수 팝업 이어 내년 KBO 프로야구 중계 공략…2030 세대 접점 확대",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kWEVXREExalFxYy15WXFlZ2hxaXNHVVFGamZNaEI2NHM2cUlwMzk5LV96elZiTHhtczQwejVvaUpROE5CZjIybld4TnpHaDczd1BPMEVQYVRYX0x1Zm01ZE5vYUdTMENQbUFKcQ?oc=5",
-      "source": "와이드경제",
-      "pubDate": "Thu, 26 Nov 2026"
+      "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DZWNSNTI0MExGLUkwUWh4ZzdXcWxYTDVyeWo2a0p5dUZodFN0WmV0bzhUemJpREd5TlhSVmQ3dHlVYVpQaHZxemtkZUlIVUNfLU40Uk9PbDc5U2PSAWBBVV95cUxQQXhJUEhHbC1pTXU1Y25BRDhOZkJhUnBlYWhFdl9GdGVIbkNvSXhuVUVGU1lRTnR5TjdrRDlnUE85NnZwYnZVd19pdGNWTDloN3VCMENiSUdFN09fdXdEV08?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Mon, 30 Nov 2026"
     },
     {
       "title": "프로야구 ’쩐의 전쟁’ 시작됐다…KBO, FA 승인 선수 22명 명단 발표",
@@ -428,10 +428,10 @@
       "pubDate": "Mon, 16 Nov 2026"
     },
     {
-      "title": "[2027 프로야구 스토브리그] KBO리그 ‘FA 제도’의 ‘명과 암’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85MHF6ZkxfQVk4RkQ2QUg5Q0V4ZFY0TUJOOVZXOWV6VFFKNTZGamp0dDNWeDhZLUYzamxMazZMdUItYzZvYmJRTFhFT3llMVhKVFY5ZE5CeVozRDhOQ0p4Zkd4UjVCNEUxV0I0VQ?oc=5",
-      "source": "뉴시안",
-      "pubDate": "Wed, 18 Nov 2026"
+      "title": "\"노시환 KBO리그 돌아갈 예정\"...美 매체 기자, 포스팅 실패 '확인'",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiMGZSZVlCamI0LVE3QkZWNzJVeVlsSzAwTW41VmlONGhKTmNrOHFtQ0U0ajVtQXhSY0NrSHNhUXBFRUU3ak1qckUwZ0lDMGlxWUJtZS14UzEyODA?oc=5",
+      "source": "일간스포츠",
+      "pubDate": "Mon, 30 Nov 2026"
     }
   ],
   "batters": {
