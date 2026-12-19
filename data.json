@@ -184,188 +184,536 @@
   "ranks": [
     {
       "순위": 1,
-      "팀명": "삼성",
-      "경기": 144,
-      "승": 83,
-      "무": 3,
-      "패": 58,
-      "승률": 0.589,
-      "게임차": "0.0",
-      "연속": "4패",
-      "최근10경기": "4승-6패-0무"
-    },
-    {
-      "순위": 2,
-      "팀명": "KT",
-      "경기": 144,
-      "승": 90,
-      "무": 5,
-      "패": 49,
-      "승률": 0.647,
-      "게임차": "-8.0",
-      "연속": "10승",
-      "최근10경기": "9승-0패-1무"
-    },
-    {
-      "순위": 3,
       "팀명": "KIA",
       "경기": 144,
-      "승": 79,
+      "승": 87,
       "무": 2,
-      "패": 63,
-      "승률": 0.556,
-      "게임차": "4.5",
-      "연속": "1승",
+      "패": 55,
+      "승률": 0.613,
+      "게임차": "0.0",
+      "연속": "우승",
       "최근10경기": "7승-3패-0무"
     },
     {
-      "순위": 4,
-      "팀명": "LG",
+      "순위": 2,
+      "팀명": "삼성",
       "경기": 144,
       "승": 78,
-      "무": 1,
-      "패": 65,
-      "승률": 0.545,
-      "게임차": "6.0",
-      "연속": "1패",
-      "최근10경기": "3승-7패-0무"
+      "무": 2,
+      "패": 64,
+      "승률": 0.549,
+      "게임차": "9.0",
+      "연속": "준우승",
+      "최근10경기": "5승-5패-0무"
+    },
+    {
+      "순위": 3,
+      "팀명": "LG",
+      "경기": 144,
+      "승": 76,
+      "무": 2,
+      "패": 66,
+      "승률": 0.535,
+      "게임차": "11.0",
+      "연속": "플레이오프",
+      "최근10경기": "6승-4패-0무"
+    },
+    {
+      "순위": 4,
+      "팀명": "두산",
+      "경기": 144,
+      "승": 74,
+      "무": 2,
+      "패": 68,
+      "승률": 0.521,
+      "게임차": "13.0",
+      "연속": "와일드카드",
+      "최근10경기": "4승-6패-0무"
     },
     {
       "순위": 5,
-      "팀명": "두산",
+      "팀명": "KT",
       "경기": 144,
-      "승": 73,
-      "무": 5,
-      "패": 66,
-      "승률": 0.525,
-      "게임차": "9.0",
-      "연속": "2패",
+      "승": 72,
+      "무": 2,
+      "패": 70,
+      "승률": 0.507,
+      "게임차": "15.0",
+      "연속": "와일드카드",
       "최근10경기": "6승-4패-0무"
     },
     {
       "순위": 6,
       "팀명": "SSG",
       "경기": 144,
-      "승": 65,
-      "무": 5,
-      "패": 74,
-      "승률": 0.468,
-      "게임차": "17.0",
-      "연속": "1패",
-      "최근10경기": "7승-3패-0무"
+      "승": 72,
+      "무": 2,
+      "패": 70,
+      "승률": 0.507,
+      "게임차": "15.0",
+      "연속": "5위결정전",
+      "최근10경기": "6승-4패-0무"
     },
     {
       "순위": 7,
       "팀명": "롯데",
       "경기": 144,
-      "승": 64,
-      "무": 3,
-      "패": 77,
-      "승률": 0.454,
-      "게임차": "19.0",
-      "연속": "2승",
-      "최근10경기": "4승-5패-1무"
+      "승": 66,
+      "무": 4,
+      "패": 74,
+      "승률": 0.471,
+      "게임차": "20.0",
+      "연속": "정규시즌",
+      "최근10경기": "5승-5패-0무"
     },
     {
       "순위": 8,
-      "팀명": "NC",
+      "팀명": "한화",
       "경기": 144,
-      "승": 64,
+      "승": 66,
       "무": 2,
-      "패": 78,
-      "승률": 0.451,
-      "게임차": "19.5",
-      "연속": "1승",
-      "최근10경기": "2승-8패-0무"
+      "패": 76,
+      "승률": 0.465,
+      "게임차": "21.0",
+      "연속": "정규시즌",
+      "최근10경기": "3승-7패-0무"
     },
     {
       "순위": 9,
-      "팀명": "한화",
+      "팀명": "NC",
       "경기": 144,
-      "승": 57,
-      "무": 4,
-      "패": 83,
-      "승률": 0.407,
-      "게임차": "25.5",
-      "연속": "2패",
-      "최근10경기": "3승-7패-0무"
+      "승": 61,
+      "무": 2,
+      "패": 81,
+      "승률": 0.43,
+      "게임차": "26.0",
+      "연속": "정규시즌",
+      "최근10경기": "4승-6패-0무"
     },
     {
       "순위": 10,
       "팀명": "키움",
       "경기": 144,
-      "승": 50,
-      "무": 4,
-      "패": 90,
-      "승률": 0.357,
-      "게임차": "32.5",
-      "연속": "1승",
-      "최근10경기": "5승-5패-0무"
+      "승": 58,
+      "무": 0,
+      "패": 86,
+      "승률": 0.403,
+      "게임차": "30.0",
+      "연속": "정규시즌",
+      "최근10경기": "3승-7패-0무"
     }
   ],
   "sched": [
     {
-      "일시": "11.03.(화)18:30",
-      "원정팀": "삼성",
-      "원정점수": 7,
-      "원정투수/비고": "최원태패",
-      "홈팀점수": 8,
-      "홈팀": "KT",
-      "홈투수/비고": "승대니엘",
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
       "구장": "수원",
-      "중계": "SBS"
+      "중계": "-"
     },
     {
-      "일시": "11.04.(수)18:30",
-      "원정팀": "삼성",
-      "원정점수": 3,
-      "원정투수/비고": "김태훈승",
-      "홈팀점수": 2,
-      "홈팀": "KT",
-      "홈투수/비고": "패오원석",
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
       "구장": "수원",
-      "중계": "MBC"
+      "중계": "-"
     },
     {
-      "일시": "11.06.(금)18:30",
-      "원정팀": "KT",
-      "원정점수": 1,
-      "원정투수/비고": "소형준패",
-      "홈팀점수": 5,
-      "홈팀": "삼성",
-      "홈투수/비고": "승후라도",
-      "구장": "대구",
-      "중계": "KBS2"
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
     },
     {
-      "일시": "11.07.(토)14:00",
-      "원정팀": "KT",
-      "원정점수": 5,
-      "원정투수/비고": "로건패",
-      "홈팀점수": 10,
-      "홈팀": "삼성",
-      "홈투수/비고": "승이재희",
-      "구장": "대구",
-      "중계": "SBS"
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
     },
     {
-      "일시": "11.08.(일)14:00",
-      "원정팀": "KT",
-      "원정점수": 1,
-      "원정투수/비고": "대니엘패",
-      "홈팀점수": 12,
-      "홈팀": "삼성",
-      "홈투수/비고": "승원태인",
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
       "구장": "대구",
-      "중계": "MBC"
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "삼성VS키움",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "고척",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KTVS롯데",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "사직",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "LGVSNC",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "창원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "SSGVS한화",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대전",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KIAVS두산",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KTVS롯데",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "사직",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KIAVS두산",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "SSGVS한화",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대전",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "삼성VS키움",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "고척",
+      "중계": "-"
+    },
+    {
+      "일시": "18:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "LGVSNC",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "창원",
+      "중계": "-"
     }
   ],
   "news": [
     {
-      "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
+      "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물]",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dVhEXzc4Qm5KS2hQVHd0R2xTOXZPV2NqbXlUSWxVVXhTYUNKMUxtZGRvV2RRdkhpbjYtTC1vR0lxSFN3c2pLYmlwOWxaTHAyX2JzYUpYZ0J0RjhESmNQSkw2WTZXcHhhUV90cm5R0gFzQVVfeXFMTU02cEJZdmJ6NlpwZmZUZ19Sdzl6Q3JFaXFxbV9IckRxOWlEb2E2OGlXM05aQW5QR0pBMDJfRktrbjNaZHZDRlpDOXh3U0pZWThYeGN4YndvUEw2aHljVzVld1BHb0M3dG9PYzR2SDBNUnUzdw?oc=5",
+      "source": "한국일보",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "일본 규약 베끼던 KBO, 이젠 일본이 배우러 온다",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQ1V6dXpMVUNMS0kwWUY1S1dvT3dlYlJfRy1QWlBFSkFidVJhcDlpRTN1cmU1aXhoMGlXeFRzd1dYSDA2eUl6MFR6b2I3UkxvTnNNazFCekZ3STZqbUpVSFFubGNCeHVEdEQw?oc=5",
+      "source": "주간조선",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "[프로야구] 2027시즌 KBO 내년 3월 20일 대구·수원·광주·잠실·문학 개막전",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIM0tMdVlOSUFDa3M3Zlk2VW5fUXUxVTRjalZjbnF3dDdOclRQRzdpdl9ydTZpT2VYX3VNYzVQOTJWc01YT0NUVGd5eVNPZVZSM2U3ZHRra2hMd3BS?oc=5",
       "source": "뉴스핌",
-      "pubDate": "Thu, 17 Dec 2026"
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
+      "source": "톱스타뉴스",
+      "pubDate": "Fri, 18 Dec 2026"
     },
     {
       "title": "KBO 프로야구·유명 가수 공연 티켓 매크로로 싹쓸이…2억대 부당이득",
@@ -374,16 +722,34 @@
       "pubDate": "Wed, 16 Dec 2026"
     },
     {
+      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
+      "source": "금강일보",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "2027 프로야구 3월 20일 개막…팀당 144경기·올스타전 7월 3일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGQ2WFp2Y0ktY09iVDNuUWIyVHFnUHl3dXVmME1Ob1VrcmtJNnN2aWlhbjVqZjhldGg1VTdzeWFYUjROUDg5TXZWWnNqSFRNcTRwM2NaMzZWXzhSYmtqcjkyMFJiZGs5OWfSAW5BVV95cUxOemVwUFQ1b1FxMnNiQk5IdHQxV2RLN29maFpDbms3RG9hd0ZJX29xY0R2Ni00OXRqMEVBbUd5c3U3OURpTkpvbTMxY1g1TktMbnZCTmZ1d29pTzg4V29td3F4d29HcThUNk5CUk5uZw?oc=5",
+      "source": "중부매일",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은?",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
+      "source": "이투데이",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
       "title": "KBO 리그, 프로야구 연봉킹 구단은 어디?",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "source": "대전일보",
       "pubDate": "Tue, 15 Dec 2026"
     },
     {
-      "title": "‘이정후 전 동료’ 비벤스 KBO행 가시화…도미니카 구단 “한국팀과 계약”",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tdlk0bEk2VHF1bUdweXgyUFVOWk5ZLXEyTjQ4dDhVSVZMUV9sX3RMZ3pnaTlWYkNLNDY3VWxCNWtFTG9PdUVZc1pXT0ZSUlRFZGJZUw?oc=5",
-      "source": "이투데이",
-      "pubDate": "Thu, 17 Dec 2026"
+      "title": "2027년 KBO리그, 역대 가장 빠른 3월 20일 시작",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jN2Z2NWd3LVhlaHNWQU81dGNRalI2bzViemo1ZFBEVDBXNHpEOEI0dUNNRXZoa3c3M2FOU3ZwcHNSUkVESmc3R0lHdjdrQy1NU1QzMWdsbXFkNkE?oc=5",
+      "source": "일간스포츠",
+      "pubDate": "Fri, 18 Dec 2026"
     },
     {
       "title": "'KBO 프로야구 한정판' 해태 홈런볼서 '롯데 자이언…-증권플러스",
@@ -392,46 +758,10 @@
       "pubDate": "Tue, 15 Dec 2026"
     },
     {
-      "title": "‘한국판 드라이브라인’ 시동? KBO, 日 전문기관과 손잡고 투수·타자 바이오메카닉스 분석 도입",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kM002NFdwdHRzd0lPbE5IVjltekRTbUMxMFlEd2tDX1JTLTZENHBpb0VvV3BUXzBLMUQxTGtLeUpuRTkzRWRXVEZVT0lyMGcwZHZqWm5VOXZwUjQ?oc=5",
-      "source": "일간스포츠",
-      "pubDate": "Thu, 17 Dec 2026"
-    },
-    {
-      "title": "구글의 첫 韓 스포츠 픽은 '프로야구'…내년 AI검색 등판",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSGNfUWk0bk1Mb3Jmck1fS2g1MVBaTEZGd3FoX2VwUjlnU1YtRlRRSEw1XzF6QzNTZ09haDZQcy1Wb1R4azJZdFNadC1lYS1rTURWd1hR?oc=5",
-      "source": "지디넷코리아",
-      "pubDate": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "'뜨거운 감자 ABS존' 왜? KBO는 낮추려 하고, 선수들은 찬반 늦추나",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oRDFPRVhmM3VKRlZRYm9uVmRkM2x1VGIxTy1rR2VvVDRDTFdBMl8zQ0dONU5ZNVVnTmZ1LWxQOE41NlJkSEJnZVVZTm1Wc3NfeWcwLWp5emlfZWxLRjVrX2R5VDlsNmhMQkppbU1kNW1BLTZMc1E?oc=5",
-      "source": "스타뉴스",
-      "pubDate": "Thu, 17 Dec 2026"
-    },
-    {
-      "title": "KBO, 프로야구 한화 내야수 노시환 MLB에 포스팅 요청",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RF93M25ybmgwcm9xQmJFNmRxS0dKbjU4NUZpTmNyWHd2X3k3TVlwN3JzTlpCbE9TMHVSbGxDSVVGaS1ucjAwVVBSNjY4dzV4RGY2UThhazg1RUHSAWBBVV95cUxQeEZDRjlHMzF2dGRxV0ZzU29lYWdEVkVWa0trdzNocV9JTmJCelRYTE03SF81bmNlZ29VcDJ4aFRvdWtxSTNBQ1dQRWQyeUJ1cWpGU2x5Wkw0bHF2MElJYy0?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Sat, 31 Oct 2026"
-    },
-    {
-      "title": "요미우리 출신 마타, 팔꿈치 우려에도 KBO 입성 눈앞…신체검사 위해 한국으로 향한다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xRHN5Y2lDSEg0U3JDUHpIVDZQZDctVG5YMVRLSWFDQXJrdnpXWGljV29odm43WGs3MzNoTk1jQllnY2tPNExRUmVOcTRZbThYM3Y3S2d3?oc=5",
-      "source": "위키트리",
-      "pubDate": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "구글, KBO 검색 파트너로… 내년 프로야구 중계서 제미나이 알린다",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUdVM2azBPdkNiUERLMzU5S0lBMVVkbWgwdVpGUUM1emF6RXg4cUF4U3FLcm9LLWxYRlo4VVVfZjdDRGk1NnJtemxvb0hSa2hDdVp2SW03NzRqVERTQTE3cFVibG8yRldDMHB6WWVxekHSAXRBVV95cUxNZ3ZDRm5FMklpUGZYQ1liNEE5SEZicDRkZG5XWWlZNHIxc3F4ZzJMRHJDTnhJUW1DWEJOXzNSX1J0UlNxWDIwYWVnMEVHR21Ib1ZNRzdZZ0VpLXcyRnZxakFqWVEwd3BCbm1iWGcxM1hmZ280Yw?oc=5",
-      "source": "IT조선",
-      "pubDate": "Wed, 25 Nov 2026"
-    },
-    {
-      "title": "[프로야구] 김도영, 연봉 8억원 도장…이정후 넘어 KBO 6년차 최고액",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XMnFBdGVWdzNLQjNhTUFzWU1iM3ppdWFuanBQVHhaN1FETnNqS0o2Yjg4MElRdUhhYXd1RTc2MEN5aWE3QjQtYXpnQjliTzljN2phRGRwall5RTV1?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Sun, 13 Dec 2026"
+      "title": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜]",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
+      "source": "조선일보",
+      "pubDate": "Fri, 18 Dec 2026"
     }
   ],
   "batters": {
