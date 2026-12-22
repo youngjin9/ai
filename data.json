@@ -308,6 +308,17 @@
       "일시": "14:00",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "한화VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "키움VSKIA",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -324,17 +335,6 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "대구",
-      "중계": "-"
-    },
-    {
-      "일시": "14:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "한화VSLG",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
       "중계": "-"
     },
     {
@@ -440,17 +440,6 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "한화VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
       "원정투수/비고": "두산VSSSG",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -462,11 +451,11 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "롯데VS삼성",
+      "원정투수/비고": "한화VSKT",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "대구",
+      "구장": "수원",
       "중계": "-"
     },
     {
@@ -478,6 +467,17 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
       "중계": "-"
     },
     {
@@ -495,11 +495,11 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "NCVSKIA",
+      "원정투수/비고": "롯데VS삼성",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "광주",
+      "구장": "대구",
       "중계": "-"
     },
     {
@@ -561,22 +561,22 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "롯데VS삼성",
+      "원정투수/비고": "키움VSLG",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "대구",
+      "구장": "잠실",
       "중계": "-"
     },
     {
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "키움VSLG",
+      "원정투수/비고": "롯데VS삼성",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "잠실",
+      "구장": "대구",
       "중계": "-"
     },
     {
@@ -605,17 +605,6 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "SSGVS한화",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "대전",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
       "원정투수/비고": "KTVS롯데",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -632,6 +621,39 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "SSGVS한화",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대전",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KIAVS두산",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KTVS롯데",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "사직",
       "중계": "-"
     },
     {
@@ -654,28 +676,6 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "고척",
-      "중계": "-"
-    },
-    {
-      "일시": "17:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "KIAVS두산",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "17:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "KTVS롯데",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "사직",
       "중계": "-"
     },
     {
@@ -710,9 +710,9 @@
       "pubDate": "Fri, 18 Dec 2026"
     },
     {
-      "title": "2027 프로야구 일정 떴다! 3월 20일 개막→어린이날 잠실 라이벌전·삼성-롯데 사직 맞대결 [오피셜]",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObnN0VEhaNHpfeUozRWtaRFNGWTVFbGJnZDVDZUNFRDVhcDFyRndLTldmRTZoVVlQakNsbnNWUzFCYllyWmhFSFlJMUlFbWJ2MDN0OGNxUVYtYUoxQ2dyOENINFFOQk1WWFFHRDFUczUyNEhUVmJIdnhGY3pRYXc1c0NYWQ?oc=5",
-      "source": "조선일보",
+      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제?",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
+      "source": "금강일보",
       "pubDate": "Fri, 18 Dec 2026"
     },
     {
@@ -722,28 +722,10 @@
       "pubDate": "Sun, 20 Dec 2026"
     },
     {
-      "title": "KBO, 2027 프로야구 3월 20일 역대 최조기 개막…정규시즌 720경기 편성",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nMTNmb0JPYTM5OVB5Mkt4bWFUQ0kzSHVDRjZITlYtSGF3LWJZbVhRY2hkODlrT0ZaQmQzVF9Ud3d0bWJpLVBEczR2RHVZek1SOTMteGlJNW41dnlRSXJPUllRQnJmVVFEQ3E3TE9IMWdDZw?oc=5",
-      "source": "톱스타뉴스",
-      "pubDate": "Fri, 18 Dec 2026"
-    },
-    {
       "title": "KBO 리그, 프로야구 연봉킹 구단은 어디?",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "source": "대전일보",
       "pubDate": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "KBO, 2027 프로야구 정규시즌 일정 공개… 우리 팀은 언제?",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORGUtMi16M090LXAzRFEzUHVxbVBnTC0wV250VjJtcWRpOGprdkdMQTAwU05LNzZnRDI5ZFBycUFXLVZwaGwzcHhLd21HelZoeXRsSTN5OThUUHN6Z0ZPSFRELVN2b0FoTGc?oc=5",
-      "source": "금강일보",
-      "pubDate": "Fri, 18 Dec 2026"
-    },
-    {
-      "title": "2027 프로야구 3월 20일 개막…팀당 144경기·올스타전 7월 3일",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aUGQ2WFp2Y0ktY09iVDNuUWIyVHFnUHl3dXVmME1Ob1VrcmtJNnN2aWlhbjVqZjhldGg1VTdzeWFYUjROUDg5TXZWWnNqSFRNcTRwM2NaMzZWXzhSYmtqcjkyMFJiZGs5OWfSAW5BVV95cUxOemVwUFQ1b1FxMnNiQk5IdHQxV2RLN29maFpDbms3RG9hd0ZJX29xY0R2Ni00OXRqMEVBbUd5c3U3OURpTkpvbTMxY1g1TktMbnZCTmZ1d29pTzg4V29td3F4d29HcThUNk5CUk5uZw?oc=5",
-      "source": "중부매일",
-      "pubDate": "Fri, 18 Dec 2026"
     },
     {
       "title": "프로야구 KIA 이범호 감독, KBO 야구인 골프대회 우승",
@@ -752,16 +734,34 @@
       "pubDate": "Mon, 30 Nov 2026"
     },
     {
-      "title": "2027 프로야구 3월 20일 개막⋯정규시즌 경기 일정은?",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hdkw0eEl0WVNxbzJsUGY1TU1nVmhEUnFsVHlQaEJFTkdKa25zSkJLbXh5THV6ejhXS2VYN1k2alduUEk4alg5OS02WjJVc1lvSS04WQ?oc=5",
-      "source": "이투데이",
-      "pubDate": "Fri, 18 Dec 2026"
-    },
-    {
       "title": "2027년 KBO리그, 역대 가장 빠른 3월 20일 시작",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jN2Z2NWd3LVhlaHNWQU81dGNRalI2bzViemo1ZFBEVDBXNHpEOEI0dUNNRXZoa3c3M2FOU3ZwcHNSUkVESmc3R0lHdjdrQy1NU1QzMWdsbXFkNkE?oc=5",
       "source": "일간스포츠",
       "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2hqUXBvbWtqdVJpZmpYdC1hS21sTUctT0p6b1AxV0JvTzRwSkkxbDZMUDhtNEVBZlRhc1hWOWZfUXp5RU5JblprYjVtVGNNR25LZGVrVjBPMENoaFh3YWRsMXdrYXllelUyWXR6OVZzRWQzaHlYdDBHTmwyYzc3b09Naw?oc=5",
+      "source": "조선일보",
+      "pubDate": "Fri, 11 Dec 2026"
+    },
+    {
+      "title": "구글의 첫 韓 스포츠 픽은 '프로야구'…내년 AI검색 등판",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSGNfUWk0bk1Mb3Jmck1fS2g1MVBaTEZGd3FoX2VwUjlnU1YtRlRRSEw1XzF6QzNTZ09haDZQcy1Wb1R4azJZdFNadC1lYS1rTURWd1hR?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Wed, 25 Nov 2026"
+    },
+    {
+      "title": "[프로야구] KBO, 일본 넥스트 베이스와 업무협약…스포츠 과학 기반 선수 육성",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrUU4tMVU3bWVKM0N4X0puLWZFRkZaNV9WazY2dGJjamUyMjA0dU5UUTlyYWNUajlVX0JVUklVbnk2T3hJV3FQZDZ6WFE2ZV95STAxQW15VXBNcldK?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Thu, 17 Dec 2026"
+    },
+    {
+      "title": "KBO, 프로야구 한화 내야수 노시환 MLB에 포스팅 요청",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RF93M25ybmgwcm9xQmJFNmRxS0dKbjU4NUZpTmNyWHd2X3k3TVlwN3JzTlpCbE9TMHVSbGxDSVVGaS1ucjAwVVBSNjY4dzV4RGY2UThhazg1RUHSAWBBVV95cUxQeEZDRjlHMzF2dGRxV0ZzU29lYWdEVkVWa0trdzNocV9JTmJCelRYTE03SF81bmNlZ29VcDJ4aFRvdWtxSTNBQ1dQRWQyeUJ1cWpGU2x5Wkw0bHF2MElJYy0?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Sat, 31 Oct 2026"
     }
   ],
   "batters": {
