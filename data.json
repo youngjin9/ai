@@ -308,17 +308,6 @@
       "일시": "14:00",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "한화VSLG",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "14:00",
-      "원정팀": "-",
-      "원정점수": "-",
       "원정투수/비고": "키움VSKIA",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -335,6 +324,17 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
       "중계": "-"
     },
     {
@@ -385,6 +385,17 @@
       "일시": "14:00",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "두산VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "NCVS삼성",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -404,17 +415,6 @@
       "중계": "-"
     },
     {
-      "일시": "14:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "두산VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
-      "중계": "-"
-    },
-    {
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
@@ -423,6 +423,17 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
       "중계": "-"
     },
     {
@@ -462,6 +473,28 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "NCVSKIA",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -473,11 +506,22 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "롯데VS삼성",
+      "원정투수/비고": "키움VSLG",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "대구",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "두산VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
       "중계": "-"
     },
     {
@@ -517,28 +561,6 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "키움VSLG",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "한화VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
       "원정투수/비고": "롯데VS삼성",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -555,50 +577,6 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "NCVSKIA",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "광주",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "두산VSSSG",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "문학",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "삼성VS키움",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "고척",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "KTVS롯데",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "사직",
       "중계": "-"
     },
     {
@@ -616,6 +594,17 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "삼성VS키움",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "고척",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "SSGVS한화",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -627,17 +616,6 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "KIAVS두산",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "17:00",
-      "원정팀": "-",
-      "원정점수": "-",
       "원정투수/비고": "KTVS롯데",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -646,7 +624,7 @@
       "중계": "-"
     },
     {
-      "일시": "17:00",
+      "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
       "원정투수/비고": "KIAVS두산",
@@ -676,6 +654,28 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "고척",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KIAVS두산",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "17:00",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "KTVS롯데",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "사직",
       "중계": "-"
     },
     {
@@ -692,28 +692,76 @@
   ],
   "news": [
     {
-      "title": "KIA 타이거즈, 2024 한국시리즈 통합 우승 달성",
-      "link": "https://tigers.co.kr",
-      "source": "KBO",
-      "pubDate": "2024-10-28"
+      "title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50VmtBZVZiblRsMHFhRXFUN3hrVzdsVTRTWll6T21renV1WFNBZHNQV1BiMWxMOGxyS3h2QWZQM21SSi1DMzBHLW53VXY4eldtaklSZHl6S2JFbWZy?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Fri, 25 Dec 2026"
     },
     {
-      "title": "김도영, 최연소 30홈런-30도루 대기록 수립 및 정규시즌 MVP",
-      "link": "https://www.koreabaseball.com",
-      "source": "스포츠조선",
-      "pubDate": "2024-10-25"
+      "title": "한국 프로야구 레전드 조계현 KBO 전력강화위원장, 더함장터 나눔 기부 동참",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05ZzZOYlhmWHhBSVdvZndBYW1oT1lGdm1ZX05jVTdRb05IVFFYTExKZ1ZjNHpONzhRbUl5TmdpR09pSGRPYWtOQmZ1MVhzNjRwQ0o4R2l4OWI4WWRMbXk0UGw2S2oyMnNp?oc=5",
+      "source": "경인매일",
+      "pubDate": "Thu, 24 Dec 2026"
     },
     {
-      "title": "삼성 라이온즈, 플레이오프 승리로 9년 만에 한국시리즈 진출",
-      "link": "https://www.samsunglions.com",
+      "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물]",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dVhEXzc4Qm5KS2hQVHd0R2xTOXZPV2NqbXlUSWxVVXhTYUNKMUxtZGRvV2RRdkhpbjYtTC1vR0lxSFN3c2pLYmlwOWxaTHAyX2JzYUpYZ0J0RjhESmNQSkw2WTZXcHhhUV90cm5R0gFzQVVfeXFMTU02cEJZdmJ6NlpwZmZUZ19Sdzl6Q3JFaXFxbV9IckRxOWlEb2E2OGlXM05aQW5QR0pBMDJfRktrbjNaZHZDRlpDOXh3U0pZWThYeGN4YndvUEw2aHljVzVld1BHb0M3dG9PYzR2SDBNUnUzdw?oc=5",
+      "source": "한국일보",
+      "pubDate": "Fri, 18 Dec 2026"
+    },
+    {
+      "title": "KBO, 프로야구 한화 내야수 노시환 MLB에 포스팅 요청",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RF93M25ybmgwcm9xQmJFNmRxS0dKbjU4NUZpTmNyWHd2X3k3TVlwN3JzTlpCbE9TMHVSbGxDSVVGaS1ucjAwVVBSNjY4dzV4RGY2UThhazg1RUHSAWBBVV95cUxQeEZDRjlHMzF2dGRxV0ZzU29lYWdEVkVWa0trdzNocV9JTmJCelRYTE03SF81bmNlZ29VcDJ4aFRvdWtxSTNBQ1dQRWQyeUJ1cWpGU2x5Wkw0bHF2MElJYy0?oc=5",
       "source": "연합뉴스",
-      "pubDate": "2024-10-20"
+      "pubDate": "Sat, 31 Oct 2026"
     },
     {
-      "title": "2024 KBO 리그 사상 최초 천만 관중 돌파 대기록",
-      "link": "https://www.koreabaseball.com",
-      "source": "일간스포츠",
-      "pubDate": "2024-09-15"
+      "title": "KBO 리그, 프로야구 연봉킹 구단은 어디?",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
+      "source": "대전일보",
+      "pubDate": "Tue, 15 Dec 2026"
+    },
+    {
+      "title": "KBO 프로야구·유명 가수 공연 티켓 매크로로 싹쓸이…2억대 부당이득",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80VUNzUlZJSGdzcXdLNWhWUFJkVGRaZ0JTZHFvWGRfVWxDTmhnUklmRC0wYzJPR2xMdFdoOVdrbklXMjB1cV9PSTZtZmNVSEFYaHZmQ3dTQzB6WjNqRmFOWF9B?oc=5",
+      "source": "매일신문",
+      "pubDate": "Wed, 16 Dec 2026"
+    },
+    {
+      "title": "KBO 프로야구, 5일 경기 결과→현재 팀 순위?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00ZzVZQjY5Sm9Ma1FtTEhUN0o0Rlh5Z3FoM0tILU5SZldONzhMSjBodk5CQXdnTDlDVHRRNmdQOXJpUlZuQzk5X3p2bG9pVXFodkdTcmxqeE9fV0lFYUZZTTEtVnBKN2I0eE5uZmR6SW5qQQ?oc=5",
+      "source": "톱스타뉴스",
+      "pubDate": "Tue, 06 Oct 2026"
+    },
+    {
+      "title": "구글의 첫 韓 스포츠 픽은 '프로야구'…내년 AI검색 등판",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSGNfUWk0bk1Mb3Jmck1fS2g1MVBaTEZGd3FoX2VwUjlnU1YtRlRRSEw1XzF6QzNTZ09haDZQcy1Wb1R4azJZdFNadC1lYS1rTURWd1hR?oc=5",
+      "source": "지디넷코리아",
+      "pubDate": "Wed, 25 Nov 2026"
+    },
+    {
+      "title": "'미친' 야구 인기 속, 피어오르는 10구단→12구단...안그래도 수준 떨어진다는데 말입니다",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2hqUXBvbWtqdVJpZmpYdC1hS21sTUctT0p6b1AxV0JvTzRwSkkxbDZMUDhtNEVBZlRhc1hWOWZfUXp5RU5JblprYjVtVGNNR25LZGVrVjBPMENoaFh3YWRsMXdrYXllelUyWXR6OVZzRWQzaHlYdDBHTmwyYzc3b09Naw?oc=5",
+      "source": "조선일보",
+      "pubDate": "Fri, 11 Dec 2026"
+    },
+    {
+      "title": "[프로야구] KBO, 2027시즌 보류선수 568명 공시…두산 외인 3명 전원 제외",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43UEItVG5GOHJsVVZ5RTdVdVhkUkIyb2FrVUxhLU5YMzNaUE53TDhsbHg3OVFILWI2Nk9PRkRlX05Gek9seWVpUXhHZDdaWFBEUVBiaG1Rc0JDYlJE?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Mon, 30 Nov 2026"
+    },
+    {
+      "title": "프로야구 KIA 이범호 감독, KBO 야구인 골프대회 우승",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lMnJpRnVvRHVVdHFHVW56aVR2bFlmdmc5UThCeUY3NEdZT05sbGdDZkhDdGd5SlRncFRqTXBBU1JXdzNNME5pSUR1V0tQQ1pvTDJ4RHJGcHJ6TlnSAWBBVV95cUxOeC1QazkxT3dXTlBfRk11RHAwM1BVWldtaE5jREdkQTdocW96emdXd0lCZXhVa3BFX09MVFRUMjVXV0hkRE1wb1ZfMW55Z2MxazVZZTZMQnBHbWpleWhBWkk?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Mon, 30 Nov 2026"
+    },
+    {
+      "title": "KBO 프로야구, 30일 경기 결과→현재 팀 순위?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42c0FmSklIbzBpZVBzSVFGMm5NOThNUl9DaFhZT2hoeVA4eEtFMGFwcFlDb0prTGVjOHV1NEhvS1Zsa1lBWjBwQ0hwc25TNnJGVlloa09xZVVTRE5CRldGRUQwQ2dzRnlzUklYSUhwbjlsZw?oc=5",
+      "source": "톱스타뉴스",
+      "pubDate": "Wed, 30 Sep 2026"
     }
   ],
   "batters": {
