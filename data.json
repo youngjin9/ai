@@ -385,6 +385,17 @@
       "일시": "14:00",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "두산VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "14:00",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "NCVS삼성",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -404,17 +415,6 @@
       "중계": "-"
     },
     {
-      "일시": "14:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "두산VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
-      "중계": "-"
-    },
-    {
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
@@ -423,72 +423,6 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "잠실",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "한화VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "두산VSSSG",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "문학",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "롯데VS삼성",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "대구",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "NCVSKIA",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "광주",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "롯데VS삼성",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "대구",
-      "중계": "-"
-    },
-    {
-      "일시": "18:30",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "한화VSKT",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "수원",
       "중계": "-"
     },
     {
@@ -517,11 +451,33 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "키움VSLG",
+      "원정투수/비고": "한화VSKT",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "잠실",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "NCVSKIA",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "광주",
       "중계": "-"
     },
     {
@@ -561,6 +517,28 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
+      "원정투수/비고": "두산VSSSG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "한화VSKT",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "수원",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
       "원정투수/비고": "NCVSKIA",
       "홈팀점수": "-",
       "홈팀": "-",
@@ -577,6 +555,39 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "문학",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "키움VSLG",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "잠실",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "롯데VS삼성",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "대구",
+      "중계": "-"
+    },
+    {
+      "일시": "18:30",
+      "원정팀": "-",
+      "원정점수": "-",
+      "원정투수/비고": "LGVSNC",
+      "홈팀점수": "-",
+      "홈팀": "-",
+      "홈투수/비고": "-",
+      "구장": "창원",
       "중계": "-"
     },
     {
@@ -605,11 +616,11 @@
       "일시": "18:30",
       "원정팀": "-",
       "원정점수": "-",
-      "원정투수/비고": "LGVSNC",
+      "원정투수/비고": "KIAVS두산",
       "홈팀점수": "-",
       "홈팀": "-",
       "홈투수/비고": "-",
-      "구장": "창원",
+      "구장": "잠실",
       "중계": "-"
     },
     {
@@ -624,7 +635,7 @@
       "중계": "-"
     },
     {
-      "일시": "18:30",
+      "일시": "17:00",
       "원정팀": "-",
       "원정점수": "-",
       "원정투수/비고": "KIAVS두산",
@@ -643,17 +654,6 @@
       "홈팀": "-",
       "홈투수/비고": "-",
       "구장": "사직",
-      "중계": "-"
-    },
-    {
-      "일시": "17:00",
-      "원정팀": "-",
-      "원정점수": "-",
-      "원정투수/비고": "KIAVS두산",
-      "홈팀점수": "-",
-      "홈팀": "-",
-      "홈투수/비고": "-",
-      "구장": "잠실",
       "중계": "-"
     },
     {
@@ -692,16 +692,22 @@
   ],
   "news": [
     {
+      "title": "[프로야구] 美 현지 \"NC 우드포드, '경쟁 수준 낮은' KBO 등판 통해 커리어 정비해야\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVjlRaDlRYndDSktINlVvWmJ5YWdnMnZTOW9WbHQ5TnBGdjdNbjVaVDBlc0pjRXV6d2FQT29Nc3pGRWwzWnZXMXNUVjNfbzV4eTJMdWpFSFVTc1lW?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Fri, 01 Jan 2027"
+    },
+    {
+      "title": "KBO 프로야구10구단 창단 승인",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpOE1WZUtpZDl5b0lIUE1Nc0pEU0FqSnRvVUkyVk9Ea25FWVhnN2JkdUlQLV96WS1XSXI2LXMxczNHcHNLU2l3UzFkWWNkem9Q?oc=5",
+      "source": "시사전북닷컴",
+      "pubDate": "Thu, 31 Dec 2026"
+    },
+    {
       "title": "‘48억 vs 45억’ 일본 제친 몸값…실력보다 뛴 KBO 연봉",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQzg2czZIRkxyMzhnbC1maU04U21RMXR3ZE12NnhSb2hxY2dSb00zaGtJN3dWcnUwMk85M3VmbGlNX0pMaUdRbzdHTzJBVFpKMXJwNFdB?oc=5",
       "source": "중앙일보",
       "pubDate": "Sun, 27 Dec 2026"
-    },
-    {
-      "title": "[프로야구] CJ ENM, KBO리그 유무선 중계권 5년 독점 계약",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14R0ZLVjh1RTFQZllicldydVVsSS1LQ1RWWUpITWVYNVhONFpPbUUxQnVRMS1POXduVmpqUXNvQjc5MGo2T2ZSOVdSSEJ3a0FBaTdGLThIQzA1MTEy?oc=5",
-      "source": "뉴스핌",
-      "pubDate": "Tue, 29 Dec 2026"
     },
     {
       "title": "\"2031년까지 티빙서 프로야구 본다\"…CJ ENM, KBO와 온라인 중계권 재계약 [공시pick]",
@@ -710,16 +716,22 @@
       "pubDate": "Mon, 28 Dec 2026"
     },
     {
+      "title": "'KBO 프로야구 2014' 어플리케이션 마켓 1위",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wcHdzN1ZtRXZJYnpMLUFjQ001NnU2Z01rMHJCRklWRTFoNG9RQ01MS0FCZExRWS1HN2JTZzlNcFdlQ25fWnVaQWw3bVVQZw?oc=5",
+      "source": "조이뉴스24",
+      "pubDate": "Wed, 30 Dec 2026"
+    },
+    {
+      "title": "600홈런·3천안타 향한 질주…'전설의 잔치' 앞둔 프로야구",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sT1RkdUtNSVBid0lQME1tT0Fnc2ZjOWZBWkV0MGhNU1hPSmlYN3ljM2o1RFN3N2NPNnMtNGE4YktZb0J5cGhVdFZ6TUdZdktNdTJEaGNlSm5mUFXSAWBBVV95cUxQYW5ic0ZCVkRFSTgzMWJLVUJlem1OSFQ4WlhscjJnRjVLTWNfVkJKbWVFNlh3dmh0eWxaaWRPaEJSTGJ0NFVvSE5WR25tRW1HZ1EwUlBpMWNuNklkZ0d0a0M?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Fri, 01 Jan 2027"
+    },
+    {
       "title": "정부·KBO·프로야구 10개 구단, 내년 초 '폐기물 감축' 협의체 꾸린다 [최다 관중의 그림자, 야구장 폐기물]",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dVhEXzc4Qm5KS2hQVHd0R2xTOXZPV2NqbXlUSWxVVXhTYUNKMUxtZGRvV2RRdkhpbjYtTC1vR0lxSFN3c2pLYmlwOWxaTHAyX2JzYUpYZ0J0RjhESmNQSkw2WTZXcHhhUV90cm5R0gFzQVVfeXFMTU02cEJZdmJ6NlpwZmZUZ19Sdzl6Q3JFaXFxbV9IckRxOWlEb2E2OGlXM05aQW5QR0pBMDJfRktrbjNaZHZDRlpDOXh3U0pZWThYeGN4YndvUEw2aHljVzVld1BHb0M3dG9PYzR2SDBNUnUzdw?oc=5",
       "source": "한국일보",
       "pubDate": "Fri, 18 Dec 2026"
-    },
-    {
-      "title": "KBO, 프로야구 한화 내야수 노시환 MLB에 포스팅 요청",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15RF93M25ybmgwcm9xQmJFNmRxS0dKbjU4NUZpTmNyWHd2X3k3TVlwN3JzTlpCbE9TMHVSbGxDSVVGaS1ucjAwVVBSNjY4dzV4RGY2UThhazg1RUHSAWBBVV95cUxQeEZDRjlHMzF2dGRxV0ZzU29lYWdEVkVWa0trdzNocV9JTmJCelRYTE03SF81bmNlZ29VcDJ4aFRvdWtxSTNBQ1dQRWQyeUJ1cWpGU2x5Wkw0bHF2MElJYy0?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Sat, 31 Oct 2026"
     },
     {
       "title": "2027 프로야구 3월 20일 개막…잠실 대체구장 첫 경기는 한화-LG",
@@ -732,12 +744,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yM2U5NjkxRVB1YXd0Z2d3OFc1WWwtOHRIT2dTWUlOMXFKekVweUI1V1V3Wnl3OUhTTndvRG1HNm1QUWg3aWdCZGNwRTZ5Q2FHVGcyajBMZDdLRDdCSzZ1d3M1ZEpfVmhYMzZEZk5Kc9IBc0FVX3lxTE8xeWVMTGtNY1NqWXNxaER2R3F3MlpRNVdtTmxkY0cwbVpqcXRhdC04Z3pMTkF0YndPSlFaMlJTTWFhOG5ldE5iTnJlNUxUSnhzR1BVandRUTNBS0ZMQnZpT3YyTWowTVVyek1BQmpPR3hrQjQ?oc=5",
       "source": "대전일보",
       "pubDate": "Tue, 15 Dec 2026"
-    },
-    {
-      "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜 원인은 '이것'이었다 [이종성의 스포츠 문화&산업]",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02c3lma09tRkNVTElrYkVtX0wyTGxJV0tOd0ptNjh4NDlvVFZDcmlmdWhtc1JuSUdnSy1PRnNoaEw4Y2RtVEUwbHVITFdqa2dCa3V1X3VhUlBKRVhhS2hnWFNrOFpWelloTkNaNUtpRFFNN2xQOWc?oc=5",
-      "source": "스타뉴스",
-      "pubDate": "Wed, 30 Dec 2026"
     },
     {
       "title": "KBO 프로야구·유명 가수 공연 티켓 매크로로 싹쓸이…2억대 부당이득",
@@ -756,12 +762,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNldnUVRBemRIN3ZiWS14bG1NRjRQU2J3b3dUNDdabl9JZTA1RUx1NU82RFF1NmJDN2tTX29pMlo0cDV1dHFUUXBVMG5MX2t0dlBiM0UxdU5LRWk1QS1VM0hOaTdOUkx2a1E?oc=5",
       "source": "시사IN",
       "pubDate": "Wed, 16 Dec 2026"
-    },
-    {
-      "title": "구글의 첫 韓 스포츠 픽은 '프로야구'…내년 AI검색 등판",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSGNfUWk0bk1Mb3Jmck1fS2g1MVBaTEZGd3FoX2VwUjlnU1YtRlRRSEw1XzF6QzNTZ09haDZQcy1Wb1R4azJZdFNadC1lYS1rTURWd1hR?oc=5",
-      "source": "지디넷코리아",
-      "pubDate": "Wed, 25 Nov 2026"
     }
   ],
   "batters": {
